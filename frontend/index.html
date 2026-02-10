@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>БайрШалгая - Үндсэн хуудас</title>
+    <link rel="stylesheet" href="assets/css/main.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <h2>БайрШалгая</h2>
+            </div>
+            <div class="nav-right">
+                <span id="userName" class="user-name"></span>
+                <button onclick="logout()" class="btn-logout">Гарах</button>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <div class="welcome-card">
+            <h1>Тавтай морил!</h1>
+            <p id="welcomeMessage"></p>
+        </div>
+
+        <div class="stats-grid">
+            <div class="stat-card">
+                <div class="stat-icon">🏢</div>
+                <h3>Төслүүд</h3>
+                <p class="stat-number">4</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">🏠</div>
+                <h3>Нийт байр</h3>
+                <p class="stat-number">360+</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">✅</div>
+                <h3>Баталгаажсан</h3>
+                <p class="stat-number">360</p>
+            </div>
+
+            <div class="stat-card">
+                <div class="stat-icon">👥</div>
+                <h3>Хэрэглэгчид</h3>
+                <p class="stat-number" id="userCount">-</p>
+            </div>
+        </div>
+
+        <div class="features-grid">
+            <div class="feature-card">
+                <h3>🔍 Байр шалгах</h3>
+                <p>Гэрээний дугаараар үл хөдлөх хөрөнгө шалгах</p>
+                <button class="btn-primary">Шалгах</button>
+            </div>
+
+            <div class="feature-card">
+                <h3>📋 Миний бүртгэл</h3>
+                <p>Таны бүртгүүлсэн үл хөдлөх хөрөнгүүд</p>
+                <button class="btn-primary">Харах</button>
+            </div>
+
+            <div class="feature-card">
+                <h3>📄 Баримт бичиг</h3>
+                <p>Баталгаажуулалтын баримтууд</p>
+                <button class="btn-primary">Үзэх</button>
+            </div>
+        </div>
+    </div>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/index.js"></script>
+</body>
+</html>

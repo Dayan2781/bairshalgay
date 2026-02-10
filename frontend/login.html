@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Нэвтрэх - БайрШалгая</title>
+    <link rel="stylesheet" href="assets/css/auth.css">
+</head>
+<body>
+    <div class="login-container">
+        <div class="logo">
+            <h1>БайрШалгая</h1>
+            <p>Үл хөдлөх хөрөнгийн баталгаажуулалт</p>
+        </div>
+
+        <div id="errorMessage" class="error-message"></div>
+        <div id="successMessage" class="success-message"></div>
+
+        <form id="loginForm">
+            <div class="form-group">
+                <label for="email">Имэйл хаяг</label>
+                <input 
+                    type="email" 
+                    id="email" 
+                    name="email" 
+                    placeholder="email@example.com"
+                    required
+                    autocomplete="email"
+                >
+            </div>
+
+            <div class="form-group">
+                <label for="password">Нууц үг</label>
+                <div class="password-container">
+                    <input 
+                        type="password" 
+                        id="password" 
+                        name="password" 
+                        placeholder="••••••••"
+                        required
+                        autocomplete="current-password"
+                    >
+                    <button type="button" class="toggle-password" id="togglePassword">
+                        👁️
+                    </button>
+                </div>
+            </div>
+
+            <div class="forgot-password">
+                <a href="#">Нууц үг мартсан уу?</a>
+            </div>
+
+            <button type="submit" class="btn" id="loginBtn">
+                Нэвтрэх
+            </button>
+        </form>
+
+        <div class="divider">
+            <span>ЭСВЭЛ</span>
+        </div>
+
+        <div class="register-link">
+            Бүртгэлгүй юу? <a href="#">Бүртгүүлэх</a>
+        </div>
+    </div>
+
+    <script src="assets/js/config.js"></script>
+    <script src="assets/js/login.js"></script>
+</body>
+</html>
