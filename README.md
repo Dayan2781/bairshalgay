@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 \# БайрШалгая
 
 
@@ -106,3 +107,6 @@ Supabase SQL Editor дээр `database/migration.sql` ажиллуулах
 
 MIT License © 2024 БайрШалгая
 
+=======
+# bairshalgay
+>>>>>>> e5a749e509a9efbbfde06d210e0ff514af53e2d9

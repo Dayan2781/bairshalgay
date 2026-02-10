@@ -66,5 +66,12 @@
 
     <script src="assets/js/config.js"></script>
     <script src="assets/js/login.js"></script>
+ <script>
+        // URL параметр шалгах (registration амжилттай бол)
+        const urlParams = new URLSearchParams(window.location.search);
+        if (urlParams.get('registered') === 'success') {
+            showSuccess('successMessage', 'Амжилттай бүртгэгдлээ! Одоо нэвтэрнэ үү.');
+        }
+    </script>
 </body>
 </html>

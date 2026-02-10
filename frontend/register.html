@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="mn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Бүртгүүлэх - БайрШалгая</title>
+    <link rel="stylesheet" href="assets/css/auth.css">
+</head>
+<body>
+    <div class="register-container">
+        <div class="logo">
+            <h1>БайрШалгая</h1>
+            <p>Үл хөдлөх хөрөнгийн баталгаажуулалт</p>
+        </div>
+
+        <div id="errorMessage" class="error-message"></div>
+        <div id="successMessage" class="success-message"></div>
+
+        <!-- Step 1: Бүртгэл -->
+        <div id="registerStep" class="step-container">
+            <form id="registerForm">
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="surname">Овог *</label>
+                        <input 
+                            type="text" 
+                            id="surname" 
+                            name="surname" 
+                            placeholder="Дорж"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label for="name">Нэр *</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            name="name" 
+                            placeholder="Бат"
+                            required
+                        >
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Имэйл хаяг *</label>
+                    <input 
+                        type="email" 
+                        id="email" 
+                        name="email" 
+                        placeholder="example@email.com"
+                        required
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="phone">Утасны дугаар (8 орон)</label>
+                    <input 
+                        type="tel" 
+                        id="phone" 
+                        name="phone" 
+                        placeholder="99999999"
+                        pattern="[0-9]{8}"
+                        maxlength="8"
+                    >
+                </div>
+
+                <div class="form-group">
+                    <label for="password">Нууц үг * (дор хаяж 8 тэмдэгт)</label>
+                    <div class="password-container">
+                        <input 
+                            type="password" 
+                            id="password" 
+                            name="password" 
+                            placeholder="••••••••"
+                            required
+                            minlength="8"
+                        >
+                        <button type="button" class="toggle-password" id="togglePassword">
+                            👁️
+                        </button>
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="confirmPassword">Нууц үг давтах *</label>
+                    <div class="password-container">
+                        <input 
+                            type="password" 
+                            id="confirmPassword" 
+                            name="confirmPassword" 
+                            placeholder="••••••••"
+                            required
+                            minlength="8"
+                        >
+                        <button type="button" class="toggle-password" id="toggleConfirmPassword">
+                            👁️
+                        </button>
+                    </div>
+                </div>
+
+                <button type="submit" class="btn" id="registerBtn">
+                    Бүртгүүлэх
+                </button>
+            </form>
+        </div>
+
+        <!-- Step 2: Email баталгаажуулалт -->
+        <div id="verifyStep" class="step-container hidden">
+            <div class="verify-info">
+                <h3>📧 Имэйл баталгаажуулалт</h3>
+                <p>Таны имэйл хаяг (<strong id="verifyEmail"></strong>) руу 6 оронтой баталгаажуулах код илгээлээ.</p>
+            </div>
+
+            <form id="verifyForm">
+                <div class="form-group">
+                    <label for="verifyCode">Баталгаажуулах код</label>
+                    <input 
+                        type="text" 
+                        id="verifyCode" 
+                        name="verifyCode" 
+                        placeholder="123456"
+                        maxlength="6"
+                        pattern="[0-9]{6}"
+                        required
+                    >
+                </div>
+
+                <button type="submit" class="btn" id="verifyBtn">
+                    Баталгаажуулах
+                </button>
+            </form>
+
+            <div class="resend-code">
+                <p>Код ирээгүй юу? <a href="#" id="resendCode">Дахин илгээх</a></p>
+            </div>
+        </div>
+
+        <div class="divider">
+            <span>ЭСВЭЛ</span>
+        </div>
